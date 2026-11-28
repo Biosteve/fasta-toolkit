@@ -1,6 +1,6 @@
 # fasta-toolkit — length, GC and ORF stats for BRCA1, TP53 and KRAS mRNAs
 
-A small, tested Python toolkit that downloads three human RefSeq mRNAs from NCBI,
+A small, tested Python toolkit (based on basic Python syntax) that downloads three human RefSeq mRNAs from NCBI,
 validates them and reports sequence statistics and the translated ORF.
 
 ## Overview
